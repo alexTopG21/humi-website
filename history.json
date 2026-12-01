@@ -664,5 +664,21 @@
       "https://www.researchgate.net/publication/391782918_Evaluation_of_Magnet_Demagnetization_Behavior_in_Permanent_Magnet_Linear_Synchronous_Motors"
     ],
     "status": "expired"
+  },
+  {
+    "id": "20261202-041022",
+    "created_at": "2026-12-02T04:10:22+09:00",
+    "title": "ヒューマノイドの関節は「力を測る」べきか、「推定する」で足りるか：トルクセンシングとセンサレス推定の分岐点",
+    "topic": "Humanoid joint design choice: dedicated joint torque sensors vs. sensorless external force estimation",
+    "sources": [
+      "https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/",
+      "https://roboticsandautomationnews.com/2026/11/13/why-build-a-humanoid-robot-from-the-sensor-up-the-thinking-behind-gentos-corl-2026-debut/107075/",
+      "https://www.openpr.com/news/4681263/honpine-tchl-joint-module-adds-built-in-torque-sensor",
+      "https://dailyaibrief.com/news/higen-rnm-unveils-humanoid-robot-actuator-platform-AJlyw9nf",
+      "https://aijourn.com/higen-rnm-targets-humanoid-robotics-next-bottleneck-the-actuator/",
+      "https://arxiv.org/html/2309.04138",
+      "https://www.schaeffler.com/remotemedien/media/_shared_media_rwd/08_investor_relations/presentations/20260205_humanoids_at_schaeffler.pdf"
+    ],
+    "status": "pending"
   }
 ]
