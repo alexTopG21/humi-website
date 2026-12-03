@@ -780,5 +780,22 @@
       "https://www.useboa.com/guides/fcc-covered-list-robots"
     ],
     "status": "pending"
+  },
+  {
+    "id": "20261203-110105",
+    "created_at": "2026-12-03T11:01:05+09:00",
+    "title": "Proception Pro-1は65,000ドル、うち手が50,000ドル：企業公表の「熱マージン6倍・200万サイクル」をどう読むか",
+    "topic": "Proception Pro-1 tendon-driven hand: unit cost, company-reported reliability claims, and implications for Japan",
+    "sources": [
+      "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/",
+      "https://wpnews.pro/news/proception-takes-hands-first-approach-with-pro-1-robot",
+      "https://dailyaibrief.com/news/proception-pro-1-dexterous-manipulation-robot-VfyV5id9",
+      "https://dataphoenix.info/news/proception-pro-one-research-robot-unveiling",
+      "https://digestai.news/story/proception-launches-pro-1-research-robot-with-dexterous-hands-for-65-0",
+      "https://humanoid.guide/product/prohand-1-0/",
+      "https://jobswithstartups.com/startups/910515f9-c6d4-4a09-b92e-4123e2fcec0c",
+      "https://earningscalls.dev/blog/humanoid-robots-are-a-supplier-story"
+    ],
+    "status": "pending"
   }
 ]
