@@ -798,5 +798,26 @@
     ],
     "status": "published",
     "url": "https://humi-ai.com/ja/blog/proception-pro-1-tendon-hand-cost-reliability/"
+  },
+  {
+    "id": "20261204-110059",
+    "created_at": "2026-12-04T11:00:59+09:00",
+    "title": "非常停止が転倒を招く：Unitree H1-2の展開論文とISO/CD 25785-1から読む「安全な状態」の再定義",
+    "topic": "E-stop as a hazard for actively balancing humanoids, based on a Unitree H1-2 deployment paper (arXiv 2611.15928) and ISO/CD 25785-1 / ANSI/A3 TR R15.108 drafts",
+    "sources": [
+      "https://arxiv.org/abs/2611.15928",
+      "https://arxivlens.com/paperview/details/runtime-safety-and-emergency-stops-on-a-full-size-humanoid-deployment-lessons-and-a-case-for-graduated-force-authority-4593fca5a7d499e0",
+      "https://arxiv.org/abs/2611.15928v1",
+      "https://arxiv.org/pdf/2611.15928",
+      "https://arxiv.org/html/2611.15928",
+      "https://biped.news/article/humanoid-robot-safety-standards-2026",
+      "https://www.automate.org/robotics/blogs/safety-by-design-how-humanoid-robots-must-evolve-to-depart-the-walled-garden",
+      "https://www.i-scoop.eu/iso-25785-1-explained-and-what-it-means-for-humanoid-robot-safety/",
+      "https://wpnews.pro/news/agility-unveils-digit-5-humanoid-robot-for-industrial-work",
+      "https://www.provael.com/compliance/iso-25785/",
+      "https://aiforsocialgood.ca/blog/discover-the-best-artificial-intelligence-humanoid-unleash-the-power-of-ai-technology",
+      "https://iotdigitaltwinplm.com/humanoid-robots-manufacturing-reality-vs-hype-2026/"
+    ],
+    "status": "pending"
   }
 ]
