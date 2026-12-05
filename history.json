@@ -900,5 +900,25 @@
       "https://www.sec.gov/Archives/edgar/data/2074973/000121390026120842/0001213900-26-120842-index.htm"
     ],
     "status": "failed"
+  },
+  {
+    "id": "20261205-193811",
+    "created_at": "2026-12-05T19:38:11+09:00",
+    "title": "ヒューマノイドの膝に遊星ローラねじを使う理由：リニア駆動のコスト構造と「499元」の読み方",
+    "topic": "Planetary roller screws in humanoid knee joints and the cost, price and precision stack of linear actuators",
+    "sources": [
+      "https://link.springer.com/chapter/10.1007/978-981-95-2098-5_42",
+      "https://www.mdpi.com/2075-1702/14/12/1413",
+      "https://www.mdpi.com/2075-1702/14/12/1413/pdf",
+      "https://humanoid.guide/planetary-roller-screws-humanoid-robots/",
+      "https://humanoid.guide/humanoid-actuator-supplier-landscape/",
+      "https://ningbo.chinadaily.com.cn/2026-01/27/c_1157428.htm",
+      "https://humanoid.guide/linear-vs-rotary-actuators-humanoid-joints/",
+      "https://robotics.techbuzzchina.com/reports/lead-screws-linear.html",
+      "https://ibbimujir.com/writing/the-humanoids-are-not-coming-soon/",
+      "https://robottoday.com/suppliers-discovery/shenzhen-nous-robot-co-ltd",
+      "https://www.researchgate.net/publication/226356986_Humanoid_Robot_LOLA-_Research_Platform_for_High-SpeedWalking"
+    ],
+    "status": "pending"
   }
 ]
