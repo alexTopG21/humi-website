@@ -236,7 +236,7 @@ def ask_for_tool(client, meter: Meter, role: str, prompt: str, tool: dict) -> di
     messages = [{"role": "user", "content": f"{prompt}\n\nWhen you are done, call the {name} tool with the result. "
                                             f"Do not answer in plain text."}]
     for _ in range(2):
-        r = client.messages.create(model=CFG["models"][role], max_tokens=12000, tools=[tool], messages=messages)
+        r = client.messages.create(model=CFG["models"][role], max_tokens=20000, tools=[tool], messages=messages)
         meter.add(role, r.usage)
         if r.stop_reason == "max_tokens":
             raise RuntimeError(f"{name}: the model ran out of output tokens")
