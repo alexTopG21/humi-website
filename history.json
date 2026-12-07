@@ -991,5 +991,22 @@
       "https://www.alphaxiv.org/abs/2503.22459"
     ],
     "status": "expired"
+  },
+  {
+    "id": "20261207-110059",
+    "created_at": "2026-12-07T11:00:59+09:00",
+    "title": "サムスンの人型ロボットは電池を自分で交換するのか：2170セル×2パックの報道値を検算する",
+    "topic": "Samsung humanoid robot self-swapping dual battery packs (2170 cells, hot-swap, docking, thermal management)",
+    "sources": [
+      "https://www.thelec.net/news/articleView.html?idxno=16098",
+      "https://www.makeuseof.com/samsungs-humanoid-robot-doesnt-need-humans-change-batteries-do-that-itself/",
+      "https://www.ubergizmo.com/2026/12/samsungs-humanoid-robot/",
+      "https://www.sammobile.com/news/samsungs-humanoid-robot-could-self-swap-its-dual-batteries/",
+      "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.76736",
+      "https://www.renesas.com/en/document/whp/high-performance-battery-systems-next-generation-humanoid-robots",
+      "https://www.powerelectronicsnews.com/as-robots-leave-the-factory-battery-architecture-moves-to-the-foreground/",
+      "https://www.hyxinbattery.com/solid-state-batteries-humanoid-robots-energy-density-safety-runtime/"
+    ],
+    "status": "pending"
   }
 ]
