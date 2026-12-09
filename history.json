@@ -1215,5 +1215,19 @@
       "https://agihunt.info/en/papers/2603.01631"
     ],
     "status": "pending"
+  },
+  {
+    "id": "20261209-110058",
+    "created_at": "2026-12-09T11:00:58+09:00",
+    "title": "中国MIITのヒューマノイド規格SJ/T 12356・12357を読む：関節と手指の「比較の土台」と、まだ見えない数値要件",
+    "topic": "China MIIT humanoid integrated joint and dexterous hand standards SJ/T 12356/12357",
+    "sources": [
+      "https://humanoid.guide/china-issues-five-humanoid-robot-standards-covering-testing/",
+      "https://blog.pebblous.ai/report/china-miit-humanoid-robot-standards-2026-11/en/",
+      "https://eu.36kr.com/en/p/4076568022537350",
+      "https://humanoidapac.ai/article-miit-humanoid-standards-2026-en.html",
+      "https://www.trendforce.com/research/download/RP261203TF"
+    ],
+    "status": "pending"
   }
 ]
