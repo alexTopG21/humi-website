@@ -1603,5 +1603,23 @@
     ],
     "status": "published",
     "url": "https://humi-ai.com/ja/blog/vla-control-rate-jetson-inference-latency/"
+  },
+  {
+    "id": "20261212-110057",
+    "created_at": "2026-12-12T11:00:57+09:00",
+    "title": "Optimusの「年間100万台ライン」と空欄の生産能力：株主総会発言とQ3開示から読む量産の論点",
+    "topic": "Tesla Optimus production scaling vs. disclosed capacity (Dec 3, 2026 shareholder meeting and Q3 disclosures), implications for Japanese suppliers and manufacturers",
+    "sources": [
+      "https://teslanorth.com/2026/12/03/tesla-2026-shareholder-meeting-transcript-what-elon-musk-said/",
+      "https://stockanalysis.com/stocks/tsla/transcripts/775937-agm-2026/",
+      "https://www.humanoidsdaily.com/news/musk-optimus-80-percent-tesla-revenue-shareholder-meeting-2026",
+      "https://finance.biggo.com/news/081b1d7f-97f8-4725-b42f-a8469d982ca2",
+      "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066775/tsla-20260930.htm",
+      "https://ai.42how.com/en/article/69567231-c0c9-44de-b677-28966498d0c1",
+      "https://aibusiness.vc/robots/tesla-optimus-production-starts-q3-2026-results-when-you-can-buy-one",
+      "https://247wallst.com/investing/2026/12/09/elon-musk-predicts-humanoid-robots-will-probably-account-for-80-of-teslas-long-term-revenue-asked-when-friends-can-have-one-he-said-probably-in-about-a-year",
+      "https://www.getcoretech.net/articles/humanoid-robots-2026-who-is-actually-working"
+    ],
+    "status": "pending"
   }
 ]
