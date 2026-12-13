@@ -1785,5 +1785,18 @@
       "https://arxiv.org/pdf/1602.05134"
     ],
     "status": "hold"
+  },
+  {
+    "id": "20261214-005440",
+    "created_at": "2026-12-14T00:54:40+09:00",
+    "title": "(skipped)",
+    "topic": "same sources as 20261208-015334",
+    "sources": [
+      "https://ieeexplore.ieee.org/abstract/document/11203109",
+      "https://www.sciencedirect.com/science/article/abs/pii/S0735193326017914",
+      "https://www.researchgate.net/publication/417347582_Multiscale_Thermal_Transport_in_High-Power-Density_Robotic_Actuators_Cooling_Architectures_and_Thermal_Modeling",
+      "https://escholarship.org/content/qt0qz3p57g/qt0qz3p57g_noSplash_deb33daa9d84ab0346cd18a07ba5f154.pdf"
+    ],
+    "status": "duplicate"
   }
 ]
