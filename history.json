@@ -2038,5 +2038,20 @@
       "https://eureka.patsnap.com/resources/blog/articles/5-ways-to-improve-flexspline-wear-in-humanoid-robots/"
     ],
     "status": "hold"
+  },
+  {
+    "id": "20261215-110057",
+    "created_at": "2026-12-15T11:00:57+09:00",
+    "title": "中空軸関節の配線は「度/メートル」で決まる：igusの±360°/m定格と自由長0.375 mの計算",
+    "topic": "Cable routing through hollow-shaft humanoid joints and torsion-per-metre cable ratings (igus CFROBOT8.PLUS)",
+    "sources": [
+      "https://press.igus.com/2026/07/30/bus-cable-for-%C2%B1360-m-torsion-on-robots/",
+      "https://www.roboticstomorrow.com/news/2026/09/30/igus-launches-new-devicenet-cable-designed-for-dynamic-robotic-applications/27187/",
+      "https://humanoid.guide/hollow-shaft-cable-routing-humanoid-joints/",
+      "https://arxiv.org/pdf/2407.21781",
+      "https://hybrid-robotics.berkeley.edu/publications/ICRA2025_Berkeley_Humanoid.pdf",
+      "https://note.com/kagawatomo/n/n66a8bbe002e3?hl=en"
+    ],
+    "status": "pending"
   }
 ]
