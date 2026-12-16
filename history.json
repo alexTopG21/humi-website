@@ -2194,5 +2194,26 @@
       "https://www.urdupoint.com/weird/en/story/297.html"
     ],
     "status": "failed"
+  },
+  {
+    "id": "20261217-005535",
+    "created_at": "2026-12-17T00:55:35+09:00",
+    "title": "NN社の人型ロボット部品参入を読む：5軸加工と精密計測で入る二次サプライヤーと、設備共用の論点",
+    "topic": "NN, Inc. entering humanoid actuator parts (gears, pulley-and-cable) via 5-axis precision machining: supplier entry and shared-capacity economics",
+    "sources": [
+      "https://www.globenewswire.com/news-release/2026/12/15/3422155/0/en/nn-inc-announces-new-business-wins-and-ramp-up-for-humanoid-ai-robotics-manufacturer.html",
+      "https://www.investing.com/news/company-news/nn-inc-wins-humanoid-robotics-contracts-targets-50m-market-93CH-5088299",
+      "https://investors.nninc.com/news-releases/news-release-details/nn-inc-announces-new-business-wins-and-ramp-humanoid-ai-robotics",
+      "https://www.sec.gov/Archives/edgar/data/0000918541/000091854126000124/nnincoppenheimerdecember.htm",
+      "https://www.sec.gov/Archives/edgar/data/0000918541/000091854126000118/pressrelease2026-q3.htm",
+      "https://www.sec.gov/Archives/edgar/data/0000918541/000091854126000093/nnincraisesfull-year2026.htm",
+      "https://www.gurufocus.com/news/9257929/nn-inc-nnbr-ramps-up-humanoid-robotics-motion-control-production",
+      "https://drillr.ai/article/hsai-hesai-xpeng-xpev-build-humanoid-robot-joints-house-2026",
+      "https://6ix.com/news/nn-inc-announces-new-business-wins-and-ramp-up-for-humanoid-ai-robotics-manufacturer",
+      "https://www.stocktitan.net/news/NNBR/nn-inc-announces-new-business-wins-and-ramp-up-for-humanoid-ai-hdfq1otyiov9.html",
+      "https://tickeron.com/blogs/why-is-nn-inc-nnbr-stock-up-6-54-today-65736/",
+      "https://www.tipranks.com/news/the-fly/nn-inc-notes-new-business-wins-ramp-up-for-humanoid-ai-robotics-manufacturer-thefly-news"
+    ],
+    "status": "pending"
   }
 ]
