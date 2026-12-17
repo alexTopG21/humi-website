@@ -2215,5 +2215,19 @@
       "https://www.tipranks.com/news/the-fly/nn-inc-notes-new-business-wins-ramp-up-for-humanoid-ai-robotics-manufacturer-thefly-news"
     ],
     "status": "pending"
+  },
+  {
+    "id": "20261217-110058",
+    "created_at": "2026-12-17T11:00:58+09:00",
+    "title": "NITTOKUの人型ロボット向けモーター製造装置、累計約239億円の受注を読む：今期の業績に入らない受注の見方",
+    "topic": "NITTOKU humanoid-robot motor production equipment orders, and the gap between order announcements and revenue",
+    "sources": [
+      "https://toaruossan.substack.com/p/primer-02-why-rising-backlogs-fail",
+      "https://japan.co.jp/e/reports/japan-nittoku-humanoid-robot-motor-production-equipment-orders-2026.html",
+      "https://www.zoominfo.com/c/nittoku-america-inc/76481771",
+      "https://humanoid.guide/humanoid-robot-actuation-report/",
+      "https://industryeurope.com/sectors/technology-innovation/trends-and-outlook-for-actuators-the-muscles-behind-humanoid/"
+    ],
+    "status": "pending"
   }
 ]
