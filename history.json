@@ -2230,5 +2230,19 @@
     ],
     "status": "published",
     "url": "https://humi-ai.com/ja/blog/nittoku-humanoid-motor-line-orders-backlog/"
+  },
+  {
+    "id": "20261218-110101",
+    "created_at": "2026-12-18T11:01:01+09:00",
+    "title": "NSKのヒューマノイド用アクチュエータ仕様を読む：「110 N·m/kg」は繰り返しピークと質量上限の組み合わせ",
+    "topic": "NSK humanoid joint actuator spec sheet: how to read the repetitive-peak torque-to-weight claim",
+    "sources": [
+      "https://www.nsk.com/tools-resources/research-and-development/technical-review/2026/actuators-for-robots/",
+      "https://www.nsk.com/tools-resources/research-and-development/technical-review/",
+      "https://www.newsminimalist.com/articles/nsk-to-showcase-robot-actuators-and-thin-section-bearings-at-robonext2026-a3e1d725",
+      "https://www.mordorintelligence.com/industry-reports/humanoid-robot-actuator-market",
+      "https://github.com/Luminous-Dynamics/symtropy/issues/6230"
+    ],
+    "status": "pending"
   }
 ]
