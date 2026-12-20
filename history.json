@@ -2324,5 +2324,25 @@
       "https://en.wikipedia.org/wiki/Robo_One"
     ],
     "status": "hold"
+  },
+  {
+    "id": "20261220-110057",
+    "created_at": "2026-12-20T11:00:57+09:00",
+    "title": "Hesaiのアクチュエータ売上を読む：Sharpa向け原価加算の利益率は40〜50%から70〜80%へ",
+    "topic": "Hesai's humanoid robot actuator revenue, related-party cost-plus pricing with Sharpa, and reading the 2026 filings",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0001861737/000110465926125142/tm2629463d1_ex99-1.htm",
+      "https://finance.yahoo.com/technology/ai/articles/hesai-group-reports-third-quarter-083000117.html",
+      "https://www.investing.com/news/transcripts/earnings-call-transcript-hesai-posts-record-q3-2026-revenue-as-robotics-gains-traction-93CH-5015371",
+      "https://www.sec.gov/Archives/edgar/data/0001861737/000110465926098050/tm2623467d1_ex99-1.htm",
+      "https://investor.hesaitech.com/static-files/6818458c-66de-430d-a6b8-cec395b6f55b",
+      "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/982892/hesai-sets-connected-party-supply-deal-with-sharpa-for-lidar-and-robotics/",
+      "https://www.sec.gov/Archives/edgar/data/1861737/000110465926041786/tm2611481d2_ex99-1.htm",
+      "https://www.sec.gov/Archives/edgar/data/0001861737/000110465926089024/tm2621807d1_ex99-3.htm",
+      "https://www.webull.ca/news-detail/15321966922785792",
+      "https://www.sec.gov/Archives/edgar/data/0001861737/000110465926089024/tm2621807d1_ex99-2.htm",
+      "https://drillr.ai/article/hsai-hesai-xpeng-xpev-build-humanoid-robot-joints-house-2026"
+    ],
+    "status": "pending"
   }
 ]
