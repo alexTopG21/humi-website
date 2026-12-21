@@ -297,6 +297,7 @@ Then write research notes in English:
 - the story in two sentences, and why it matters
 - the key technical details, numbers, names and dates, each tied to the page it came from
 - what it could mean for Japan: {CFG['japan_angle']}
+- practical angle, where the story supports it: {CFG.get('practical_angle', '')}
 - anything uncertain or disputed
 Only include facts from pages you actually read. Be concise but specific."""
     tools = [{"type": CFG["web_search_tool"], "name": "web_search", "max_uses": CFG["max_searches_per_run"]}]
@@ -341,6 +342,7 @@ Rules:
 - Structure: no H1. Start with "## はじめに", use ## headings, end with "## まとめ" (short bullet summary),
   then "## 参考資料" listing the sources you used as Markdown links.
 - Include a section on what this means for Japan (companies, manufacturing, investors) only where the notes support it.
+- Where the notes support it, include the practical data-quality side: {CFG.get('practical_angle', '')}
 
 RESEARCH NOTES:
 {notes}
@@ -525,6 +527,12 @@ def _front(title: str, date: str, description: str, translation: str | None) -> 
     return "\n".join(lines + ["---", "", ""])
 
 
+def _footer(key: str) -> str:
+    """Fixed closing note from config.yaml, added after the editor's review so it is never rewritten."""
+    text = " ".join((CFG.get(key) or "").split())
+    return f"\n\n---\n\n{text}\n" if text else "\n"
+
+
 def publish(site: pathlib.Path, draft: dict) -> list[str]:
     """Write the Japanese post (and its English version, if any) and push. Returns the URLs."""
     date = now().date().isoformat()
@@ -541,12 +549,12 @@ def publish(site: pathlib.Path, draft: dict) -> list[str]:
     en_path = CFG.get("post_url_pattern_en", "/blog/{slug}/").format(slug=slug)
     (ja_dir / f"{date}-{slug}.md").write_text(
         _front(draft["title"], date, draft["description"], en_path if english else None)
-        + draft["body"].strip() + "\n", encoding="utf-8")
+        + draft["body"].strip() + _footer("footer_ja"), encoding="utf-8")
     paths = [ja_path]
     if english:
         (en_dir / f"{date}-{slug}.md").write_text(
             _front(english["title"], date, english["description"], ja_path)
-            + english["body_markdown"].strip() + "\n", encoding="utf-8")
+            + english["body_markdown"].strip() + _footer("footer_en"), encoding="utf-8")
         paths.append(en_path)
     commit_and_push(site, f"blog: {draft['title']}")
     return [CFG["site_url"].rstrip("/") + x for x in paths]

@@ -2,26 +2,49 @@
 
 # --- What to write about -------------------------------------------------
 topic: >
-  Humanoid robots and physical AI: the technology (actuators, reducers, sensors,
-  hands, batteries, robot foundation models, sim-to-real, manufacturing of humanoids)
-  and the money side (costs, supply chains, funding rounds, company strategy, earnings,
-  what investors are betting on).
+  Training data for humanoid robots and robot foundation models: how robot learning data is collected
+  (teleoperation rigs, first-person/egocentric video, motion capture, data-collection operations and
+  marketplaces), what is in the major datasets (open releases such as LeRobot-format and egocentric
+  datasets, and what companies say about their own data), data quality and curation (what makes footage
+  unusable, filtering, labeling, deduplication), data costs and the companies selling robot data,
+  sim-to-real and synthetic data versus real data, and privacy and consent rules for recording people.
+  Humanoid and physical-AI news is in scope when it says something about data or learning: a new model and
+  the data it was trained on, a deployment that produces data, a funding round for a data company.
+  Pure hardware or supply-chain stories with no link to data or learning are out of scope.
 
 audience: >
-  Japanese engineers, manufacturing professionals and investors who want a deeper,
-  more technical view than Japanese tech media usually gives.
+  Japanese robotics and AI engineers, teams that collect or buy robot training data, manufacturers
+  considering recording their own factory work as training data, and investors following physical AI.
+  They want concrete, technical detail that Japanese tech media rarely gives.
 
 # Where Layer 1 should look. Prefer deep, primary or expert sources from the US.
 preferred_sources: >
-  Company engineering blogs and technical reports, arXiv papers, SEC filings,
-  earnings calls and investor letters, IEEE Spectrum, deep-dive analyst newsletters,
-  conference talks, and long-form interviews with founders or engineers.
+  arXiv papers and dataset papers, dataset cards and documentation (Hugging Face, project pages),
+  company engineering blogs and technical reports from robot-learning labs and humanoid makers,
+  announcements and documentation from robot-data companies, conference talks (CoRL, RSS, ICRA),
+  long-form interviews with researchers and founders, and funding or earnings news about data companies.
 
 # The angle that makes this blog different.
 japan_angle: >
-  Explain what it means for Japan: Japanese component makers (reducers, bearings,
-  motors, sensors, tools), Japanese manufacturers that could adopt humanoids, and
-  Japanese investors. Only where the sources support it; do not invent facts.
+  Explain what it means for Japan: Japanese factories and workplaces as sources of training data,
+  Japanese companies that could collect, sell or buy robot data, how Japan's Act on the Protection of
+  Personal Information (APPI) applies to video of workers, and what Japanese robotics teams can learn.
+  Only where the sources support it; do not invent facts.
+
+# A practical angle to include when the story touches on it (never as an advertisement).
+practical_angle: >
+  When the story involves collecting or using video or sensor data, explain the practical data-quality
+  issues it raises, for example blur, poor lighting, camera shake, hands leaving the frame, people's faces
+  (privacy), frozen or duplicated recordings, and how teams check and filter data. Only with facts from
+  the sources; do not mention or promote any product.
+
+# Added at the end of every published post, after the editor's review (Markdown).
+footer_ja: >
+  *HUMI は、ロボット学習用の一人称・ロボットカメラ動画をチェックし、使える映像と使えない映像を見分けるソフトウェア
+  [HUMI Inspect](/ja/inspect/) を開発しています。試験導入のご相談は[こちら](/ja/inspect/#pilot)から。*
+footer_en: >
+  *HUMI builds [HUMI Inspect](/inspect/), software that checks first-person and robot-camera training video
+  and tells you which footage is usable. To try it on your own data, [request a pilot](/inspect/#pilot).*
 
 length: "3,000〜5,000字"
 
