@@ -2345,5 +2345,24 @@
     ],
     "status": "published",
     "url": "https://humi-ai.com/ja/blog/hesai-actuator-sharpa-cost-plus-related-party/"
+  },
+  {
+    "id": "20261221-110116",
+    "created_at": "2026-12-21T11:01:16+09:00",
+    "title": "Atlasの新ハンドは指4本・13自由度：小指を外して量産と保守を優先した設計判断を読む",
+    "topic": "Boston Dynamics Atlas four-finger 13-DOF hand design for mass production, serviceability and sim-to-real",
+    "sources": [
+      "https://www.tech-quire.com/articles/boston-dynamics-atlas-four-finger-hand/",
+      "https://www.robothot.com/boston-dynamics-unveils-four-fingered-hand-for-atlas-humanoid",
+      "https://daily.dev/posts/a-robust-robot-hand-engineered-for-mass-production-gwulnpxek",
+      "https://news.google.com/read/CBMiiAFBVV95cUxPcldnVVBSMG9Ka2JIM0pSNVdhWmg5ZWphb3p1Uy02WExDZnhsbXJJQ0RBbllPajdzN0oxUkZGdjJEQnA2N2s2RnI0SjRRa0h0Sm82ZTF2VFlreTE3YzNyY29pMlJhVnVfUFB1MnJrZU1NeGhaQkpueUVLdHprV0pBQmtIRFVJMUVV?hl=en-US&gl=US&ceid=US%3Aen",
+      "https://aiweekly.co/alerts/boston-dynamics-drops-the-pinky-on-new-13-dof-atlas-hand",
+      "https://thetechlantis.com/news/atlas-robot-new-hand-design-boston-dynamics",
+      "https://constraintalpha.substack.com/p/harmonic-drive-systems-the-reducer",
+      "https://automotivecloudwatch.substack.com/p/half-the-humanoid-is-a-car-part",
+      "https://www.investing.com/news/earnings/harmonic-drive-systems-raises-fullyear-forecast-on-strong-orders-93CH-5018350",
+      "https://finance.biggo.com/news/JP_6324.T_2026-08-07"
+    ],
+    "status": "pending"
   }
 ]
