@@ -2385,5 +2385,13 @@
       "https://semiconductorx.com/humanoid-semiconductor-stack.html"
     ],
     "status": "expired"
+  },
+  {
+    "id": "20261223-110103",
+    "created_at": "2026-12-23T11:01:03+09:00",
+    "title": "",
+    "topic": "",
+    "sources": [],
+    "status": "failed"
   }
 ]
