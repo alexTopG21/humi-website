@@ -1,8 +1,8 @@
 name: Blog agent - check Telegram replies
 
 on:
-  schedule:
-    - cron: "7,22,37,52 * * * *"   # every 15 minutes
+  # Started by the Cloudflare Worker "humi-cron" (GitHub's own schedule ran hours late
+  # and used up Actions minutes on top of it).
   workflow_dispatch:
 
 permissions:
