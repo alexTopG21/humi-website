@@ -61,7 +61,7 @@ permalink: /ja/inspect/
       <li><i class="k-basic"></i><div><h3>ファイルの基本情報</h3><p>長さ、解像度、フレームレート、読み込めないファイル。</p></div></li>
       <li><i class="k-basic"></i><div><h3>記録の問題</h3><p>映像の停止・破損、レンズがふさがれた映像、そして同じバッチや以前のバッチと重複して納品された映像。</p></div></li>
     </ul>
-    <p class="parts-note"><strong>開発中：</strong>作業ペース、ロボットログの停止・急な動作、MCAP・ROS bagへの対応。</p>
+    <p class="parts-note"><strong>開発中：</strong>作業ペース、ロボットログの停止・急な動作の検出。</p>
   </div>
 </section>
 
@@ -128,7 +128,7 @@ permalink: /ja/inspect/
   <div class="wrap">
     <h2>よくある質問</h2>
     <details><summary>動画はどこかにアップロードされますか？</summary><p>いいえ。HUMI Inspectはお客様の端末に導入し、その場で動画を処理します。サンプルを共有いただく場合を除き、映像を受け取ることはありません。</p></details>
-    <details><summary>対応している形式は？</summary><p>MP4、MOV、AVI、MKV、WEBMの動画と、LeRobot形式のロボットデータセット（v2・v3）に対応しています。全エピソード・全カメラをチェックし、不合格のエピソードはワンステップで除外できます。MCAP・ROS bagには対応予定です。</p></details>
+    <details><summary>対応している形式は？</summary><p>MP4、MOV、AVI、MKV、WEBMの動画、LeRobot形式のロボットデータセット（v2・v3）、ロボットの記録（ROS 1・ROS 2 の bag、MCAP）に対応しています。全エピソード・全カメラをチェックし、タイムスタンプからフレーム欠落も検出、不合格のエピソードはワンステップで除外できます。</p></details>
     <details><summary>作業が正しく行われたかも判定できますか？</summary><p>現時点ではできません。今は映像として使えるか（明るさ、鮮明さ、揺れ、手、プライバシー）を判定します。作業レベルのチェックは、組立とハンドリングの作業から順に開発予定です。</p></details>
     <details><summary>費用は？</summary><p>初期パートナーとの試験導入は無料です。その後は、会社ごとの年間定額ライセンス（使用量無制限、アップデートとサポート込み）を予定しています。</p></details>
     <details><summary>どんな組織向けですか？</summary><p>国内でロボットの学習データを収集・購入しているチーム向けです。データ収集会社、ヒューマノイド・ロボットメーカー、研究機関など。</p></details>
