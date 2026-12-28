@@ -2585,5 +2585,23 @@
     "topic": "",
     "sources": [],
     "status": "failed"
+  },
+  {
+    "id": "20261228-110102",
+    "created_at": "2026-12-28T11:01:02+09:00",
+    "title": "EgoAtlas（1,001時間・547人）を読む：ステレオ+IMUの一人称データの設計と、残る同意・効果検証の論点",
+    "topic": "EgoAtlas: stereo + IMU egocentric dataset of paid skilled work, its sensing, curation, and consent design",
+    "sources": [
+      "https://www.alphaxiv.org/abs/2612.egoatlas-egocentric-stereo-skilled-work",
+      "https://www.alphaxiv.org/abs/2612.egoatlas-egocentric-stereo-skilled-work.pdf",
+      "https://github.com/player0718/awesome-ego-video-datasets",
+      "https://github.com/Pui89/PUI89-Research/pull/137",
+      "https://blog.pebblous.ai/blog/hubego-100k-egocentric-work-video/en/",
+      "https://arxiv.org/pdf/2608.08285",
+      "https://arxiv.org/html/2506.17185v1",
+      "https://www.orfonline.org/expert-speak/looking-through-their-eyes-egocentric-data-collection-in-india",
+      "https://arxiv.org/pdf/2603.09741"
+    ],
+    "status": "pending"
   }
 ]
