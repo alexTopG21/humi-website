@@ -2603,5 +2603,25 @@
       "https://arxiv.org/pdf/2603.09741"
     ],
     "status": "expired"
+  },
+  {
+    "id": "20261229-110102",
+    "created_at": "2026-12-29T11:01:02+09:00",
+    "title": "Aktoria Roboticsの600万ドル調達を読む：ロボットの失敗と人の介入を「データ」にする設計と、未検証の数字",
+    "topic": "Intervention data from live-shift teleoperation in working facilities (Aktoria Robotics $6M seed round)",
+    "sources": [
+      "https://www.business-standard.com/companies/start-ups/aktoria-raises-6-million-to-scale-real-world-data-collection-for-robots-126121501330_1.html",
+      "https://www.einnews.com/pr_news/962597332/aktoria-robotics-raises-6-million-seed-led-by-accel-to-collect-the-robot-data-that-s-hardest-to-get",
+      "https://dealroom.co/news/182030-aktoria-robotics-raises-6m-to-capture-robots-hardest-to-get-data/",
+      "https://www.einpresswire.com/article/962597332/aktoria-robotics-raises-6-million-seed-led-by-accel-to-collect-the-robot-data-that-s-hardest-to-get",
+      "https://en.wowtale.net/2026/12/16/236491/",
+      "https://www.forbes.com/sites/johnkoetsier/2026/12/15/robots-fail-all-the-time-this-startup-just-raised-6-million-to-monetize-that/",
+      "https://roboticsandautomationnews.com/2026/12/16/aktoria-robotics-6-million-seed-real-world-data/108772/",
+      "https://arxiv.org/pdf/2012.06733",
+      "https://biped.news/article/figure-index-robot-training-dataset-2026",
+      "https://arxiv.org/pdf/2611.26916",
+      "https://www.technologyreview.com/2026/04/01/1134863/humanoid-data-training-gig-economy-2026-breakthrough-technology/"
+    ],
+    "status": "pending"
   }
 ]
