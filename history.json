@@ -2623,5 +2623,25 @@
       "https://www.technologyreview.com/2026/04/01/1134863/humanoid-data-training-gig-economy-2026-breakthrough-technology/"
     ],
     "status": "expired"
+  },
+  {
+    "id": "20261230-110101",
+    "created_at": "2026-12-30T11:01:01+09:00",
+    "title": "Lute soft-yubi-100hの第三者監査を読む：重複215件と、映像と合わないグリッパ信号779件",
+    "topic": "Third-party audits of an open 100-hour UMI-style robot dataset (duplicates, stale streams, silent gripper signal)",
+    "sources": [
+      "https://arxiv.org/html/2611.03779",
+      "https://github.com/lute-corp/soft-yubi",
+      "https://github.com/mgierlach/robot-data-curation",
+      "https://github.com/Ilniczak/ghost-grasps",
+      "https://arxiv.org/pdf/2610.26854",
+      "https://claru.ai/blog/training-data-for-robotics-pipeline",
+      "https://arxiv.org/pdf/2612.01086",
+      "https://arxiv.org/pdf/2605.22283",
+      "https://huggingface.co/datasets/groundedsi/RoboCap-10k",
+      "https://www.gsi.company/blogs/robocap-10k",
+      "https://arxiv.org/html/2611.26916"
+    ],
+    "status": "pending"
   }
 ]
