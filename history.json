@@ -2660,5 +2660,24 @@
       "https://arxiv.org/pdf/2611.06817"
     ],
     "status": "expired"
+  },
+  {
+    "id": "20270101-110059",
+    "created_at": "2027-01-01T11:00:59+09:00",
+    "title": "LeRobotのVLM自動アノテーションはどこまで信頼できるか：言語ラベルの検証設計",
+    "topic": "LeRobot's VLM auto-annotation pipeline (lerobot-annotate) and how far its generated language labels can be trusted",
+    "sources": [
+      "https://huggingface.co/blog/lerobot/robots-that-talk",
+      "https://huggingface.co/docs/lerobot/annotation_pipeline",
+      "https://huggingface.co/docs/lerobot/main/fineart_vla",
+      "https://huggingface.co/blog/lerobot/lerobot-release-v070",
+      "https://arxiv.org/pdf/2605.08774",
+      "https://arxiv.org/html/2507.17520",
+      "https://arxiv.org/pdf/2610.03615",
+      "https://arxiv.org/pdf/2611.26434",
+      "https://openaccess.thecvf.com/content/CVPR2026W/EmbodiedAIinLife/papers/Yang_AoE_Always-on_Egocentric_Human_Video_Collection_for_Embodied_AI_CVPRW_2026_paper.pdf",
+      "https://arxiv.org/pdf/2610.21306"
+    ],
+    "status": "pending"
   }
 ]
