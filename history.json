@@ -2679,5 +2679,21 @@
       "https://arxiv.org/pdf/2610.21306"
     ],
     "status": "expired"
+  },
+  {
+    "id": "20270102-110119",
+    "created_at": "2027-01-02T11:01:19+09:00",
+    "title": "LingYuの一人称視点遠隔操作データセットを読む：ロボット視点の記録と「成功のみ」の設計判断（保留）",
+    "topic": "LingYu open bimanual first-person teleoperation dataset: robot-camera viewpoint and success-only curation",
+    "sources": [
+      "https://huggingface.co/blog/LingYu-Robotics/lingyu-real-world-robotics-dataset-bimanual-first",
+      "https://robottoday.com/suppliers-discovery/build-ai",
+      "https://restofworld.org/2026/china-ai-robotics-training-data/?amp=&amp=&amp=&amp=",
+      "https://egosuite100k.lightwheel.ai/",
+      "https://www.technologyreview.com/2026/04/01/1134863/humanoid-data-training-gig-economy-2026-breakthrough-technology/",
+      "https://truelabel.ai/egocentric-data",
+      "https://arxiv.org/pdf/2508.09606"
+    ],
+    "status": "hold"
   }
 ]
